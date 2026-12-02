@@ -3,7 +3,7 @@
 <!-- Animated Typing Intro -->
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=520&lines=Hi+there!+I'm+Dilum+(Hritha);Front-End+Developer+%26+Web+Designer;Building+clean+%26+interactive+experiences" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=520&lines=Hi+there!+I'm+Dilum;Front-End+Developer+%26+Web+Designer;Building+clean+%26+interactive+experiences" alt="Typing SVG" />
   </a>
 </p>
 
